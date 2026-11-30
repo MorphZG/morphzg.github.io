@@ -17,11 +17,15 @@
     --sans: "Ubuntu Sans", sans-serif;
     --font-s: 0.8rem;
     --font-m: 0.9rem;
-    --font-l: 1.2rem;
+    --font-l: 1.4rem;
+    --font-xl: 2rem;
+    --font-xxl: 3rem;
 }
 
 * {
     box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
 }
 
 html {
