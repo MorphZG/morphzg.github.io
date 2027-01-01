@@ -3,7 +3,7 @@ title: 'Hugging face i odmetnuti agenti'
 description: 'Why writing becomes a powerful way to reflect on life, share personal experiences, and connect with others.'
 pubDate: '2026-10-21'
 heroImage: ''
-thumbnail: 'src/assets/thumbnails/huggingfaceincident0002.png'
+thumbnail: '/src/assets/thumbnails/huggingfaceincident0002.png'
 tags: ['ai', 'agents', 'networks']
 category: 'ai'
 draft: true
